@@ -40,3 +40,15 @@ __pycache__/
 !.env.example
 !.env.*.example
 *.pyc
+
+# Additional Python files
+venv/
+*.pyo
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Windows temporary files
+Thumbs.db
+
+# Testing reports
+coverage/
